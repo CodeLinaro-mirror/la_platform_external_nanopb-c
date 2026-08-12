@@ -22,3 +22,12 @@ python_binary_host {
     },
     libs: ["libprotobuf-python"],
 }
+
+filegroup {
+    name: "nanopb_generator_proto",
+    srcs: [
+        "proto/nanopb.proto",
+    ],
+    path: "proto",
+    visibility: ["//visibility:public"],
+}
